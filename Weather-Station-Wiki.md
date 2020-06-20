@@ -80,6 +80,10 @@ void loop()
 }
 ```
 
+**Screenshots**
+![DHT11 with LCD and ESP32](https://i.imgur.com/tmWzEc9.jpg)
+![Temperature (F) and humidity (%) Thinkspeak data](https://i.imgur.com/BIPG05b.png)
+
 **Learnings from the Lesson**: This lesson required more knowledge of digital electronics and IoT than the first lesson. Also learned how to use LCD displays and a REST API library. Establishing a Wi-Fi connection is tricky - it needed to be a lot closer to the wireless access point for it to work.
 
 **Limitations**: When working with chips like the ESP32, not all pins are able to be used as GPIO since on-board peripherals conflict with the pins. So, without testing equipment (like a logic probe or logic analyzer), it requires more trial and error which can take up hours for beginner. 

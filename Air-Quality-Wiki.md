@@ -1,6 +1,7 @@
-**Description**: This project adds a MQ135 Air Quality sensor to the Weather Station Project. It reads the air quality (ppm) and display results to LCD, Thinkspeak.com, and Adafruit dashboard.
+# Description
+This project adds a MQ135 Air Quality sensor to the Weather Station Project. It reads the air quality (in fake-ppm) and display results to LCD, Thinkspeak.com, and Adafruit dashboard.
 
-**Materials used**:
+# Materials used
 * ESP32-WROVER
 * DHT11 sensor
 * Assorted DuPont cables
@@ -13,7 +14,7 @@
 * **2x 10kohm**
 * **5.1kohm**
 
-**Code Snippets**
+# Code Snippets
 
 ```
 #include <DHT.h>
@@ -164,14 +165,17 @@ void loop()
 
 ```
 
-**Screenshots**
+# Screenshots
 ![](https://i.imgur.com/pybjcYB.png)
+![](https://i.imgur.com/nGbKSzv.jpg)
 
-**Learnings from the Lesson**: For the bonus AdaFruit part. It was a lot harder since a POST request needs more effort than a GET. I had to set the api key header, and the content type, and provide a post request body. Didn’t take long to figure out once I used debug mode.
+# Learnings from the Lesson
+For the bonus Adafruit part. It was a lot harder since a POST request needs more effort than a GET. I had to set the api key header, and the content type, and provide a post request body. Didn’t take long to figure out once I used debug mode.
 
-**Limitations**:
+# Limitations
+While the REST APIs are sending data to the server, the sensors aren't reading or updating the LCD display.
 
-**References**: 
+# References
 MQ135 Code partially referenced from lesson
 
 [MQ135 Datasheet](https://www.olimex.com/Products/Components/Sensors/Gas/SNS-MQ135/resources/SNS-MQ135.pdf)

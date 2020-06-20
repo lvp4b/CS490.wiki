@@ -1,4 +1,4 @@
-**Description**: This Arduino project that gathers temperature and humidity data using a DHT11 sensor. It sends the data to Thinkspeak over WiFi.
+**Description**: This Arduino project gathers temperature and humidity data using a DHT11 sensor. It sends the data to Thinkspeak.com over WiFi.
 
 **Materials used**:
 * Arduino Mega 2560 (Part 1) 

@@ -80,6 +80,8 @@ void loop()
 }
 ```
 
+[Github repository](https://github.com/lvp4b/CS490/tree/master/ICP2/Arduino)
+
 **Screenshots**
 ![DHT11 with LCD and ESP32](https://i.imgur.com/tmWzEc9.jpg)
 ![Temperature (F) and humidity (%) Thinkspeak data](https://i.imgur.com/BIPG05b.png)

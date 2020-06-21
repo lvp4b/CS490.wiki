@@ -1,4 +1,4 @@
-**Welcome to CS490 IoT ICP's Wikis**
+**Welcome to Lia's CS490 IoT ICP's Wikis**
 
 **ICP 1 Wiki**: [LEDS Interface Wiki](https://github.com/lvp4b/CS490-ICP1/wiki/LEDs-Interface-Wiki)
 

@@ -44,6 +44,8 @@ void loop() {
 }
 ```
 
+[Github repository](https://github.com/lvp4b/CS490/tree/master/ICP1/Arduino)
+
 **Screenshot**
 ![](https://i.imgur.com/vPlyMWO.jpg)
 

@@ -1,4 +1,5 @@
 **Description**:
+Uses an ultrasonic distance sensor to tell when an object is too close, and when it's too close, makes some noise and flashes some lights.
 
 **Materials Used**:
 * Arduino Mega 2560
@@ -62,10 +63,15 @@ void loop() {
 }
 ```
 
+External script to copy data to a log file:
+```
+(stty speed 115200 > /dev/null && cat) < /dev/cu.usbmodem14201 | tee serial.txt
+```
+
 **Screenshot**
 ![](https://i.imgur.com/T6Sdboe.jpg?1)
 
-**Learnings from the Lesson**: Required knowledge of external sccript using MacOS terminal.
+**Learnings from the Lesson**: Learned how to do an external script using MacOS terminal.
 
 **Limitations**: Must use 5V for sensor to work.
 

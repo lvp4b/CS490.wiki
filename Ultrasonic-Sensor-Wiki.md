@@ -63,9 +63,10 @@ void loop() {
 ```
 
 **Screenshot**
+![](https://i.imgur.com/T6Sdboe.jpg?1)
 
-**Learnings from the Lesson**: 
+**Learnings from the Lesson**: Required knowledge of external sccript using MacOS terminal.
 
-**Limitations**: 
+**Limitations**: Must use 5V for sensor to work.
 
 **References**: Basic code source provided by lesson

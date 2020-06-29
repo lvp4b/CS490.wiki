@@ -5,3 +5,9 @@
 **ICP 2 Wiki**: [Weather Station Wiki](https://github.com/lvp4b/CS490/wiki/Weather-Station-Wiki)
 
 **ICP 3 Wiki**: [Air Quality Wiki](https://github.com/lvp4b/CS490/wiki/Air-Quality-Wiki)
+
+**ICP 4 Wiki**:
+
+**ICP 5 Wiki**: [Ultrasonic Sensor Wiki](https://github.com/lvp4b/CS490/wiki/Ultrasonic-Sensor-Wiki)
+
+**ICP 6 Wiki**: [Bluetooth & Wi-Fi Wiki]

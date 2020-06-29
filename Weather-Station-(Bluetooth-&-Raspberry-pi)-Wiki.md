@@ -1,6 +1,8 @@
 **Description**:
 Adds on to the weather station to include an Arduino app for viewing air quality over bluetooth and upload to Adafruit dashboard from a Raspberry Pi
 
+**Still waiting on Twitter API Approval**
+
 **Materials Used**:
 * ESP32-WROVER
 * DHT11 sensor
@@ -186,5 +188,6 @@ How to use MIT App Inventor to make android apps
 
 **Limitations**:
 Bluetooth only works at a short range.
+Still waiting for Twitter API approval.
 
 **References**: Code from Weather Station, Code provided by lesson

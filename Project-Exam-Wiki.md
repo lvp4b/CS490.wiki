@@ -1,6 +1,10 @@
 **Description**: IoT project that uses multiple sensors to design a weather station for MIT App Inventor, Adafruit, and Thinkspeak.
 
+**VIDEO LINK**:
+[https://www.youtube.com/watch?v=Py8jkJFAJzU](https://www.youtube.com/watch?v=Py8jkJFAJzU)
+
 **Team**:
+
 Lia Vang
 
 Adam Wagner

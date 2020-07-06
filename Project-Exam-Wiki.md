@@ -659,6 +659,8 @@ AdaFruit
 MIT App Inventor
 ![](https://i.imgur.com/EImwOk6.png)
 
+![](https://i.imgur.com/sS2sIQM.jpg?1)
+
 **Learnings from lesson**:
 * Learned how to use UV, barometric, and light sensors.
 

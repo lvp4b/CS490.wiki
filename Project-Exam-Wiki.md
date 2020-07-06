@@ -3,13 +3,7 @@
 **VIDEO LINK**:
 [https://www.youtube.com/watch?v=Py8jkJFAJzU](https://www.youtube.com/watch?v=Py8jkJFAJzU)
 
-**Team**:
-
-Lia Vang
-
-Adam Wagner
-
-Mengchen Wang
+**Team**: Lia Vang, Adam Wagner, Mengchen Wang
 
 **Material Used**:
 * Breadboard
@@ -30,6 +24,8 @@ Mengchen Wang
 * Bi-directional 3.3/5V level converters (Lia's setup)
 
 **Code Snippets**:
+[Github repository](https://github.com/lvp4b/CS490/tree/master/Exam)
+
 ```
 #include <Wire.h>
 #include <DHT.h>

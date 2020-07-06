@@ -656,6 +656,9 @@ ThingSpeak
 AdaFruit
 ![](https://i.imgur.com/mRcRx0r.png)
 
+MIT App Inventor
+![](https://i.imgur.com/EImwOk6.png)
+
 **Learnings from lesson**:
 * Learned how to use UV, barometric, and light sensors.
 

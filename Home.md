@@ -12,6 +12,6 @@
 
 **ICP 6 Wiki**: [Weather Station (Bluetooth & Raspberry pi) Wiki](https://github.com/lvp4b/CS490/wiki/Weather-Station-(Bluetooth-&-Raspberry-pi)-Wiki)
 
-**ICP 7 Wiki**:
+**ICP 7 Wiki**: [Traffic Light Simulator Wiki](https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki)
 
 **ICP 8 Wiki**:

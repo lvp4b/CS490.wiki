@@ -14,4 +14,4 @@
 
 **ICP 7 Wiki**: [Traffic Light Simulator Wiki](https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki)
 
-**ICP 8 Wiki**:
+**ICP 8 Wiki**: [NodeRED with Sensor tag Wiki](https://github.com/lvp4b/CS490/wiki/NodeRED-with-sensortag-and-visualizing-the-data-Wiki)

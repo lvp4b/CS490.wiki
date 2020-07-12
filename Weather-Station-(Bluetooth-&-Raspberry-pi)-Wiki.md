@@ -179,6 +179,8 @@ void loop()
 **Raspberry Pi script**
 ![](https://i.imgur.com/Oyg3aOH.png)
 
+**Video Link**: [ICP 6 Video](https://www.youtube.com/watch?v=U8-3uTqgetY)
+
 **Screenshot**
 ![](https://i.imgur.com/Z3J5hqN.jpg)
 

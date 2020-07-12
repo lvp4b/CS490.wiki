@@ -268,6 +268,7 @@
     }
 ]
 ```
+**Video Link**: [ICP 7 Video](https://www.youtube.com/watch?v=Xu6ioDMwy_8&t)
 
 **Screenshots**:
 

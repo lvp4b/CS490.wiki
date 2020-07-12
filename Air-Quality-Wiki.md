@@ -167,6 +167,8 @@ void loop()
 
 [Github repository](https://github.com/lvp4b/CS490/tree/master/ICP3/Arduino)
 
+**Video Link**: [ICP 3 Video](https://www.youtube.com/watch?v=bYPMj4LfwsI&t=1s)
+
 # Screenshots
 ![](https://i.imgur.com/pybjcYB.png)
 ![](https://i.imgur.com/nGbKSzv.jpg)

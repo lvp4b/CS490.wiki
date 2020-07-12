@@ -49,7 +49,7 @@ void loop() {
 **Screenshot**
 ![](https://i.imgur.com/vPlyMWO.jpg)
 
-**Video Link**: [ICP 1](https://www.youtube.com/watch?v=5ZRqMla5GqE)
+**Video Link**: [ICP 1 Video](https://www.youtube.com/watch?v=5ZRqMla5GqE)
 
 **Learnings from the Lesson**: This lesson is a good introduction to working with an Arduino, breadboard, LEDs, and other components. It is good practice for physical debugging and coding.
 

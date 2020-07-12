@@ -68,6 +68,8 @@ External script to copy data to a log file:
 (stty speed 115200 > /dev/null && cat) < /dev/cu.usbmodem14201 | tee serial.txt
 ```
 
+**Video Link**: [ICP 5 Video](https://www.youtube.com/watch?v=BGNUTFZ7S04)
+
 **Screenshot**
 ![](https://i.imgur.com/T6Sdboe.jpg?1)
 

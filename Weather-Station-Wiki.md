@@ -82,6 +82,8 @@ void loop()
 
 [Github repository](https://github.com/lvp4b/CS490/tree/master/ICP2/Arduino)
 
+**Video Link**: [ICP 2 Video](https://www.youtube.com/watch?v=sgMcE0MfjkY)
+
 **Screenshots**
 ![DHT11 with LCD and ESP32](https://i.imgur.com/tmWzEc9.jpg)
 ![Temperature (F) and humidity (%) Thinkspeak data](https://i.imgur.com/BIPG05b.png)

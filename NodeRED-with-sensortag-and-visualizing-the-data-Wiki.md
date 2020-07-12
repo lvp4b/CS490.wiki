@@ -321,6 +321,7 @@
     }
 ]
 ```
+**Video Link**: [ICP 8 Video](https://www.youtube.com/watch?v=jaNbHVhAZyI&t)
 
 **Screenshots**:
 

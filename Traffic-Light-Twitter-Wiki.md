@@ -30,7 +30,7 @@ while True:
     print(api.PostUpdate(f"At {datetime.now()}, the stoplight turned {str(data, 'utf-8')}"))
 ```
 
-**Video Link**:
+**Video Link**: [ICP 9 Video](https://www.youtube.com/watch?v=OqEceIsW9S4)
 
 **Screenshots**:
 ![](https://i.imgur.com/cCOnJ3K.png)

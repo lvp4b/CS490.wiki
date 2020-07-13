@@ -16,6 +16,7 @@
 
 * _Code for Raspberry Pi_
 ```
+from datetime import datetime
 import twitter
 import socket
 api = twitter.Api(consumer_key="<ENTER CONSUMER KEY>",
@@ -26,15 +27,16 @@ sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 sock.bind(("0.0.0.0", 25565))
 while True:
     data, _ = sock.recvfrom(128)
-    print(api.PostUpdate(str(data, "utf-8")))
+    print(api.PostUpdate(f"At {datetime.now()}, the stoplight turned {str(data, 'utf-8')}"))
 ```
 
+**Video Link**:
+
 **Screenshots**:
+![](https://i.imgur.com/cCOnJ3K.png)
 
-![](https://imgur.com/a/BZy9t82)
+![](https://i.imgur.com/Wh3qpHJ.png)
 
-![](https://imgur.com/a/dg2B1rA)
-
-**Learning from lesson**:
+**Learning from lesson**:  None, project consist of putting ICP 4 and 7 together.
 
 **Reference**: Traffic light [Code](https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki)

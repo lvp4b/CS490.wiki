@@ -31,6 +31,10 @@ while True:
 
 **Screenshots**:
 
+![](https://imgur.com/a/BZy9t82)
+
+![](https://imgur.com/a/dg2B1rA)
+
 **Learning from lesson**:
 
 **Reference**: Traffic light [Code](https://github.com/lvp4b/CS490/wiki/Traffic-Light-Wiki)

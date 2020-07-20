@@ -6,20 +6,24 @@
 **Programming Languages Used**:
 * TensorFlow
 * Python
+* Libraries such as Numpy, TensorFlow, Pandas, and etc...
 
-**Code Snippets**:
+**Code Snippets**: Please take a look at Github repository posted below
 
-**Github Repository**:
+**Github Repository**: [https://github.com/lvp4b/CS490/tree/master/ICP12](https://github.com/lvp4b/CS490/tree/master/ICP12)
 
-**Video Link**:
+**Video Link**: [https://www.youtube.com/watch?v=X5kx1YqdOvU](https://www.youtube.com/watch?v=X5kx1YqdOvU)
 
 **Screenshot**:
 ![](https://i.imgur.com/eV2kEHn.png)
 
 **Learnings from lesson**:
 Data training takes time to train
+
 Accuracy takes lots of time to get close to 100%
+
 Training on a Raspberry Pi is not ideal as bigger and better processor can train a lot fast and in less time.
+
 Audio recognization is harder than images.
 
 Training lung disease and health is not ideal on Raspberry Pi as memory will run out.

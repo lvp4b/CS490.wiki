@@ -17,7 +17,7 @@
 **Screenshot**:
 ![](https://i.imgur.com/eV2kEHn.png)
 
-**Learnings from lesson**:
+**Learning from lesson**:
 Data training takes time to train
 
 Accuracy takes lots of time to get close to 100%

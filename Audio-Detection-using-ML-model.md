@@ -24,7 +24,7 @@ Accuracy takes lots of time to get close to 100%
 
 Training on a Raspberry Pi is not ideal as bigger and better processor can train a lot fast and in less time.
 
-Audio recognization is harder than images.
+Audio recognition is harder than images.
 
 Training lung disease and health is not ideal on Raspberry Pi as memory will run out.
 Researching and understanding which ML model is hard.

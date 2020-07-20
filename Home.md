@@ -17,3 +17,7 @@
 **ICP 8 Wiki**: [NodeRED with Sensor tag Wiki](https://github.com/lvp4b/CS490/wiki/NodeRED-with-sensortag-and-visualizing-the-data-Wiki)
 
 **ICP 9 Wiki**: [Traffic Light Simulator with Twitter Wiki](https://github.com/lvp4b/CS490/wiki/Traffic-Light-Twitter-Wiki)
+
+**ICP 11 Wiki**: [Object Detection Wiki](https://github.com/lvp4b/CS490/wiki/Object-Detection-using-ML-&-OpenCV)
+
+**ICP 12 Wiki**: [Audio Recognition Wiki](https://github.com/lvp4b/CS490/wiki/Audio-Detection-using-ML-model)

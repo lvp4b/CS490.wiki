@@ -115,7 +115,7 @@ https://youtu.be/ArejOKNuInM
 
 ![](https://i.imgur.com/PxC3qCx.png)
 
-**Learnings from lesson**: 
+**Learning from lesson**: 
 I learned how to install OpenCV and troubleshoot OpenCV (had a problem where my cv2 is not in the file).
 Installing OpenCV on Raspberry Pi is slow and crashes when trying to make -j4
 

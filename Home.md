@@ -6,7 +6,7 @@
 
 **ICP 3 Wiki**: [Air Quality Wiki](https://github.com/lvp4b/CS490/wiki/Air-Quality-Wiki)
 
-**ICP 4 Wiki**: (Waiting for Twitter API)
+**ICP 4 Wiki**: [Weather Station (Pi & Twitter) Wiki](https://github.com/lvp4b/CS490/wiki/Weather-Station-(Raspberry-Pi-&-Twitter)-Wiki)
 
 **ICP 5 Wiki**: [Ultrasonic Sensor Wiki](https://github.com/lvp4b/CS490/wiki/Ultrasonic-Sensor-Wiki)
 

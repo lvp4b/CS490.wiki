@@ -34,6 +34,10 @@ _**Node-Red**_
 
 <img src="https://i.imgur.com/5ETUfjw.png" width=50% height=50%>
 
+_**Twitter**_
+
+<img src="https://i.imgur.com/2HTZMXw.png" width=50% height=50%>
+
 _**Facebook posts**_
 
 <img src="https://i.imgur.com/GcXOxjG.png" width=50% height=50%>
@@ -48,4 +52,5 @@ _**Node-Red Send Email**_
 * Must have a Twitter developer account
 * Facebook tokens expire
 * Facebook isn't accepting new developers due to certain circumstances
-* Node-Red email settings (Gmail two factor authentication)
+* Node-Red email settings (if you use Gmail two factor authentication)
+* We had to add pi user to the mail group

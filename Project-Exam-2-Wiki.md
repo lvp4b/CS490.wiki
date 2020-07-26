@@ -45,6 +45,7 @@ _**Node-Red Send Email**_
 <img src="https://i.imgur.com/jmrbROZ.png" width=50% height=50%>
 
 ## **Limitations**
+* Must have a Twitter developer account
 * Facebook tokens expire
 * Facebook isn't accepting new developers due to certain circumstances
 * Node-Red email settings (Gmail two factor authentication)

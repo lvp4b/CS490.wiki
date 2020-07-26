@@ -17,6 +17,9 @@
 
 * Other: Node-RED, Twitter API, Facebook API (Graphs API)
 
+*Links* : 
+* [Twitter](https://twitter.com/lvp4b)
+
 **Code Snippets**: _**LINK TO FULL CODE**_: [Node-RED Code](https://github.com/lvp4b/CS490/blob/master/Project%20Exam%202/code.json)
 
 **Screenshots**:

@@ -17,9 +17,26 @@
 
 * Other: Node-RED, Twitter API, Facebook API (Graphs API)
 
-**Code Snippets**:
+**Code Snippets**: _**LINK TO FULL CODE**_: [Node-RED Code](https://github.com/lvp4b/CS490/blob/master/Project%20Exam%202/code.json)
 
 **Screenshots**:
+_**Node-Red Visualization Dashboard**_
+
+<img src="https://i.imgur.com/Nk4Z2uI.png" width=50% height=50%>
+
+_**Node-Red**_
+
+<img src="https://i.imgur.com/5ETUfjw.png" width=50% height=50%>
+
+_**Facebook posts**_
+
+<img src="https://i.imgur.com/GcXOxjG.png" width=50% height=50%>
+<img src="https://i.imgur.com/AFe8Se1.png" width=50% height=50%>
+<img src="https://i.imgur.com/YCScl5T.png" width=50% height=50%>
+
+_**Node-Red Send Email**_
+
+<img src="https://i.imgur.com/jmrbROZ.png" width=50% height=50%>
 
 **Learning from lesson**:
 

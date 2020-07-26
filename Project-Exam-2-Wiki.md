@@ -1,28 +1,30 @@
-**Team Member**: [Lia Vang](https://github.com/lvp4b/CS490/wiki), [Adam Wagner](https://github.com/wagskc/ECE5590-IOT/wiki), Mengchen Wang
+## **Team Member** 
+[Lia Vang](https://github.com/lvp4b/CS490/wiki), [Adam Wagner](https://github.com/wagskc/ECE5590-IOT/wiki), Mengchen Wang
 
-**Description**: This project is for an end to end system for visualizing sensor data on Node-RED platform. Connects all possible sensors from previous projects ([Weather Station](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)) with node-RED and visualize the data on dashboard and social media apps such as Twitter and Facebook.
+## **Description**
+This project is for an end to end system for visualizing sensor data on Node-RED platform. Connects all possible sensors from previous projects ([Weather Station](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)) with node-RED and visualize the data on dashboard and social media apps such as Twitter and Facebook.
 
-**Task**:
+## **Task**
 1. Use all available sensors
 2. Use any virtual sensors available on node-red dashboard
 3. Use Arduino and Raspberry Pi platform to visualize your data (Use node-RED web visualization to display result)
 4. Post sensor's data to Twitter (Apply for developer account to use API) and Facebook (Sign up for developer account, create a page/group)
 
-**VIDEO LINK**:
+## **Video Link**
 
-**Material Used**:
-
+## **Material Used**
 * [Weather Station](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)
 * Raspberry Pi (NOOBS)
 
 * Other: Node-RED, Twitter API, Facebook API (Graphs API)
 
-*Links* : 
+## *Links*
 * [Twitter](https://twitter.com/lvp4b)
 
-**Code Snippets**: _**LINK TO FULL CODE**_: [Node-RED Code](https://github.com/lvp4b/CS490/blob/master/Project%20Exam%202/code.json)
+## **Code Snippets**
+ _**Link to full code**_: [Node-RED Code](https://github.com/lvp4b/CS490/blob/master/Project%20Exam%202/code.json)
 
-**Screenshots**:
+## **Screenshots**
 _**Node-Red Visualization Dashboard**_
 
 <img src="https://i.imgur.com/Nk4Z2uI.png" width=50% height=50%>
@@ -41,6 +43,6 @@ _**Node-Red Send Email**_
 
 <img src="https://i.imgur.com/jmrbROZ.png" width=50% height=50%>
 
-**Learning from lesson**:
+## **Learning from lesson**
 
-**Limitations**:
+## **Limitations**

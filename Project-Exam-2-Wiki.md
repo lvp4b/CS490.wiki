@@ -18,8 +18,9 @@ This project is for an end to end system for visualizing sensor data on Node-RED
 
 * Other: Node-RED, Twitter API, Facebook API (Graphs API)
 
-## *Links*
+## **Links**
 * [Twitter](https://twitter.com/lvp4b)
+* [Facebook](https://www.facebook.com/CS490-107128394422554) [Due to Fb limitations, posts are not live but admin can view]
 
 ## **Code Snippets**
  _**Link to full code**_: [Node-RED Code](https://github.com/lvp4b/CS490/blob/master/Project%20Exam%202/code.json)
@@ -43,6 +44,7 @@ _**Node-Red Send Email**_
 
 <img src="https://i.imgur.com/jmrbROZ.png" width=50% height=50%>
 
-## **Learning from lesson**
-
 ## **Limitations**
+* Facebook tokens expire
+* Facebook isn't accepting new developers due to certain circumstances
+* Node-Red email settings (Gmail two factor authentication)

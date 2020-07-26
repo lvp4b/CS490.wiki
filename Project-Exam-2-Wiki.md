@@ -1,4 +1,4 @@
-**Team Member**: Lia Vang, Adam Wagner, Mengchen Wang
+**Team Member**: [Lia Vang](https://github.com/lvp4b/CS490/wiki), [Adam Wagner](https://github.com/wagskc/ECE5590-IOT/wiki), Mengchen Wang
 
 **Description**: This project is for an end to end system for visualizing sensor data on Node-RED platform. Connects all possible sensors from previous projects ([Weather Station](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)) with node-RED and visualize the data on dashboard and social media apps such as Twitter and Facebook.
 

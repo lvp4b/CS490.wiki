@@ -21,3 +21,11 @@
 **ICP 11 Wiki**: [Object Detection Wiki](https://github.com/lvp4b/CS490/wiki/Object-Detection-using-ML-&-OpenCV)
 
 **ICP 12 Wiki**: [Audio Recognition Wiki](https://github.com/lvp4b/CS490/wiki/Audio-Detection-using-ML-model)
+
+**ICP 13 Wiki**: [NAO Robot Wiki](https://github.com/lvp4b/CS490/wiki/NAO-Robot-Wiki)
+
+**ICP 14 Wiki**: 
+
+**Project Based Exam 1**:
+
+**Project Based Exam 2**:

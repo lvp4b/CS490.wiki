@@ -24,7 +24,7 @@
 
 **ICP 13 Wiki**: [NAO Robot Wiki](https://github.com/lvp4b/CS490/wiki/NAO-Robot-Wiki)
 
-**ICP 14 Wiki**: 
+**ICP 14 Wiki**: [NAO Robot with Movement Wiki](https://github.com/lvp4b/CS490/wiki/NAO-Robot-with-Movement-Wiki)
 
 **Project Based Exam 1**: [Project Based Exam 1 Wiki](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)
 

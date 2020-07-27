@@ -2,6 +2,7 @@
 Use Choreographe to make virtual NAO robot introduce, act out a play, and say the alphabet
 
 ## Code Snippet
+[Nao Robot Code](https://github.com/lvp4b/CS490/tree/master/ICP13)
 
 ## Screenshots
 

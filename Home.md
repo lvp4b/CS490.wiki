@@ -26,6 +26,6 @@
 
 **ICP 14 Wiki**: 
 
-**Project Based Exam 1**:
+**Project Based Exam 1**: [Project Based Exam 1 Wiki](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)
 
-**Project Based Exam 2**:
+**Project Based Exam 2**: [Project Based Exam 2 Wiki](https://github.com/lvp4b/CS490/wiki/Project-Exam-2-Wiki)

@@ -1,5 +1,9 @@
 ## **Team Member** 
-[Lia Vang](https://github.com/lvp4b/CS490/wiki), [Adam Wagner](https://github.com/wagskc/ECE5590-IOT/wiki), Mengchen Wang
+[Lia Vang](https://github.com/lvp4b/CS490/wiki)(Arduino (Exam 1), Twitter, Node-Red)
+
+[Adam Wagner](https://github.com/wagskc/ECE5590-IOT/wiki) (Node-Red, Email)
+
+Mengchen Wang (Facebook)
 
 ## **Description**
 This project is for an end to end system for visualizing sensor data on Node-RED platform. Connects all possible sensors from previous projects ([Weather Station](https://github.com/lvp4b/CS490/wiki/Project-Exam-Wiki)) with node-RED and visualize the data on dashboard and social media apps such as Twitter, Facebook, and email.
